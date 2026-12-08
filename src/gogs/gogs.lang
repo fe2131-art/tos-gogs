@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Gogs TOS 7 Docker application.
+# File name MUST be: gogs.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs 是一款为 TerraMaster NAS 打造的轻量自托管 Git 服务。您可以在自己的 NAS 上托管代码仓库，提供 Web 界面、议题、拉取请求与 Wiki。基于 Gogs 官方 Docker 镜像（MIT 许可证）打包。首次运行时，请在 Web 安装向导中创建管理员账号。"
+
+[zh-hk]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs 是一款為 TerraMaster NAS 打造的輕量自託管 Git 服務。您可以在自己的 NAS 上託管程式碼倉庫，提供網頁介面、議題、合併請求與 Wiki。基於 Gogs 官方 Docker 映像（MIT 授權）打包。首次運行時，請在網頁安裝精靈中建立管理員帳號。"
+
+[en-us]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs is a lightweight self-hosted Git service for your TerraMaster NAS. Host your own repositories with a web interface, issues, pull requests and wikis. Packaged from the official Gogs Docker image (MIT). On first run, create your administrator account in the web installer."
+
+[ko-kr]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs는 TerraMaster NAS를 위한 가벼운 자체 호스팅 Git 서비스입니다. 웹 인터페이스, 이슈, 풀 리퀘스트, 위키와 함께 자신의 저장소를 호스팅하세요. 공식 Gogs Docker 이미지(MIT 라이선스)를 기반으로 패키징되었습니다. 첫 실행 시 웹 설치 마법사에서 관리자 계정을 만드세요."
+
+[ja-jp]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs は TerraMaster NAS 向けの軽量セルフホスト型 Git サービスです。Web インターフェース、Issue、プルリクエスト、Wiki を備えた自分のリポジトリをホストできます。公式 Gogs Docker イメージ（MIT ライセンス）を基にパッケージ化しました。初回起動時に Web インストーラーで管理者アカウントを作成してください。"
+
+[de-de]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs ist ein leichtgewichtiger, selbst gehosteter Git-Dienst für Ihr TerraMaster NAS. Hosten Sie Ihre eigenen Repositories mit Weboberfläche, Issues, Pull-Requests und Wikis. Paketiert aus dem offiziellen Gogs-Docker-Image (MIT-Lizenz). Legen Sie beim ersten Start im Web-Installer Ihr Administratorkonto an."
+
+[fr-fr]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs est un service Git auto-hébergé et léger pour votre NAS TerraMaster. Hébergez vos propres dépôts avec une interface web, des tickets, des pull requests et des wikis. Package créé à partir de l'image Docker officielle Gogs (licence MIT). Lors du premier lancement, créez votre compte administrateur dans l'installateur web."
+
+[it-it]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs è un servizio Git self-hosted e leggero per il tuo NAS TerraMaster. Ospita i tuoi repository con interfaccia web, issue, pull request e wiki. Pacchetto basato sull'immagine Docker ufficiale di Gogs (licenza MIT). Al primo avvio, crea il tuo account amministratore nel programma di installazione web."
+
+[es-es]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs es un servicio Git autohospedado y ligero para tu NAS TerraMaster. Aloja tus propios repositorios con interfaz web, incidencias, pull requests y wikis. Empaquetado desde la imagen Docker oficial de Gogs (licencia MIT). En el primer inicio, crea tu cuenta de administrador en el instalador web."
+
+[hu-hu]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "A Gogs egy könnyűsúlyú, önkiszolgáló Git-szolgáltatás TerraMaster NAS eszközökhöz. Saját tárolókat üzemeltethet webes felülettel, hibajegyekkel, pull requestekkel és wikikkel. A hivatalos Gogs Docker-kép (MIT licenc) alapján csomagolva. Első indításkor hozza létre rendszergazdai fiókját a webes telepítőben."
+
+[pl-pl]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs to lekka, samodzielnie hostowana usługa Git dla Twojego NAS TerraMaster. Hostuj własne repozytoria z interfejsem internetowym, zgłoszeniami, pull requestami i wiki. Spakowano na podstawie oficjalnego obrazu Docker Gogs (licencja MIT). Przy pierwszym uruchomieniu utwórz konto administratora w instalatorze internetowym."
+
+[tr-tr]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs, TerraMaster NAS'ınız için hafif, kendi kendine barındırılan bir Git hizmetidir. Web arayüzü, sorunlar, çekme istekleri ve vikiler ile kendi depolarınızı barındırın. Resmi Gogs Docker görüntüsünden (MIT lisansı) paketlenmiştir. İlk çalıştırmada web yükleyicisinde yönetici hesabınızı oluşturun."
+
+[ru-ru]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs — это лёгкий автономный Git-сервис для вашего NAS TerraMaster. Размещайте собственные репозитории с веб-интерфейсом, задачами, pull request'ами и вики. Пакет собран из официального Docker-образа Gogs (лицензия MIT). При первом запуске создайте учётную запись администратора в веб-установщике."
+
+[pt-pt]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "O Gogs é um serviço Git autoalojado e leve para o seu NAS TerraMaster. Aloje os seus próprios repositórios com interface web, problemas, pull requests e wikis. Empacotado a partir da imagem Docker oficial do Gogs (licença MIT). Na primeira execução, crie a sua conta de administrador no instalador web."
+
+[cs-cz]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs is a lightweight self-hosted Git service for your TerraMaster NAS. Host your own repositories with a web interface, issues, pull requests and wikis. Packaged from the official Gogs Docker image (MIT). On first run, create your administrator account in the web installer."
+
+[da-dk]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs is a lightweight self-hosted Git service for your TerraMaster NAS. Host your own repositories with a web interface, issues, pull requests and wikis. Packaged from the official Gogs Docker image (MIT). On first run, create your administrator account in the web installer."
+
+[nl-nl]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs is a lightweight self-hosted Git service for your TerraMaster NAS. Host your own repositories with a web interface, issues, pull requests and wikis. Packaged from the official Gogs Docker image (MIT). On first run, create your administrator account in the web installer."
+
+[nb-no]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs is a lightweight self-hosted Git service for your TerraMaster NAS. Host your own repositories with a web interface, issues, pull requests and wikis. Packaged from the official Gogs Docker image (MIT). On first run, create your administrator account in the web installer."
+
+[sv-se]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs is a lightweight self-hosted Git service for your TerraMaster NAS. Host your own repositories with a web interface, issues, pull requests and wikis. Packaged from the official Gogs Docker image (MIT). On first run, create your administrator account in the web installer."
+
+[el-gr]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs is a lightweight self-hosted Git service for your TerraMaster NAS. Host your own repositories with a web interface, issues, pull requests and wikis. Packaged from the official Gogs Docker image (MIT). On first run, create your administrator account in the web installer."
+
+[ro-ro]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs is a lightweight self-hosted Git service for your TerraMaster NAS. Host your own repositories with a web interface, issues, pull requests and wikis. Packaged from the official Gogs Docker image (MIT). On first run, create your administrator account in the web installer."
+
+[th-th]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs is a lightweight self-hosted Git service for your TerraMaster NAS. Host your own repositories with a web interface, issues, pull requests and wikis. Packaged from the official Gogs Docker image (MIT). On first run, create your administrator account in the web installer."
+
+[vi-vn]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs is a lightweight self-hosted Git service for your TerraMaster NAS. Host your own repositories with a web interface, issues, pull requests and wikis. Packaged from the official Gogs Docker image (MIT). On first run, create your administrator account in the web installer."
+
+[id-id]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs is a lightweight self-hosted Git service for your TerraMaster NAS. Host your own repositories with a web interface, issues, pull requests and wikis. Packaged from the official Gogs Docker image (MIT). On first run, create your administrator account in the web installer."
+
+[ar-sa]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs is a lightweight self-hosted Git service for your TerraMaster NAS. Host your own repositories with a web interface, issues, pull requests and wikis. Packaged from the official Gogs Docker image (MIT). On first run, create your administrator account in the web installer."
+
+[he-il]
+name = "Gogs"
+auth = "__PUBLISHER__"
+descript = "Gogs is a lightweight self-hosted Git service for your TerraMaster NAS. Host your own repositories with a web interface, issues, pull requests and wikis. Packaged from the official Gogs Docker image (MIT). On first run, create your administrator account in the web installer."

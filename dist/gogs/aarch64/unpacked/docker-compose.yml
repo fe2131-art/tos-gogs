@@ -1,0 +1,69 @@
+version: "3.8"
+
+services:
+  gogs-fe2131art:
+    image: gogs/gogs:0.14.4
+    container_name: gogs-fe2131art
+    restart: unless-stopped
+    volumes:
+      # All server state lives under /data (GOGS_CUSTOM=/data/gogs
+      # in the image env): repositories under /data/git, config
+      # under /data/gogs/conf, data and logs under /data/gogs.
+      # The entrypoint (docker/start.sh at the 0.14.4 tag) creates
+      # /data/gogs/{data,conf,log}, /data/git and /data/ssh on
+      # first start, so only this path is mounted. An empty data
+      # folder is safe: the server creates its layout on first
+      # start and the web installer writes the config. Back this
+      # folder up with the rest of the NAS data. /backup (the
+      # other declared volume) is only used by the optional
+      # scheduled-backup crond service (RUN_CROND, off by
+      # default) and is deliberately not mounted.
+      - /Volume1/DockerAppData/gogs-fe2131art/data:/data
+    # Web UI only (port 3000 inside the container). The image
+    # also exposes 22/tcp for the s6 openssh service, but only
+    # the web port is mapped (same as Gitea #5 / Forgejo #27:
+    # Git over HTTP via the web UI works; SSH stays
+    # container-internal).
+    ports:
+      - "18118:3000"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: field — the entrypoint is designed to start as
+    # root: it runs groupmod/usermod to set the git user's
+    # PUID/PGID (defaults 1000:1000), chowns /data when needed,
+    # and the s6 gogs service runs the server via
+    # gosu $USER /app/gogs/gogs web — i.e. the server process
+    # itself runs unprivileged (same reasoning as Gitea #5 /
+    # Forgejo #27). Forcing user: 1000:1000 would break the
+    # entrypoint's assumptions (groupmod/usermod, chown -R
+    # /data, s6 supervision state).
+    # No command: override — the image's own Entrypoint + Cmd
+    # (start.sh, then s6-svscan /app/gogs/docker/s6/) boot the
+    # server as-is (verified live: /healthcheck 200, web
+    # installer page served, restart persistence — see the
+    # research file).
+    # No credentials are packaged: on first run the web
+    # installer creates the administrator account (disclosed
+    # in all 26 languages). Until the install is completed
+    # anyone who can reach the port can open the installer, so
+    # the .lang tells the user to keep the app on the local
+    # network and complete the install promptly.
+    healthcheck:
+      # The image ships its own HEALTHCHECK (curl --noproxy
+      # localhost http://localhost:3000/healthcheck); the
+      # compose repeats the same probe (the draw.io #35
+      # pattern). The image ships curl, wget, nc and bash, so
+      # the curl probe is the natural one. /healthcheck answers
+      # 200 "OK" while the server is up (verified live; the
+      # probe itself was run one-shot against the booted server
+      # and exited 0).
+      test: ["CMD-SHELL", "curl --noproxy localhost -fsS http://localhost:3000/healthcheck >/dev/null || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18118
+    protocol: http
